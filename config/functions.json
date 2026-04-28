@@ -1,0 +1,5 @@
+{
+  "max_payload_bytes": 8192,
+  "size_warn_bytes": 65536,
+  "cdd_fallback": "home"
+}
